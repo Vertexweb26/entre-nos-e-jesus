@@ -1,0 +1,24 @@
+
+:root{
+  --bg: #F8EDEB;
+  --muted: #FADCD9;
+  --text: #A47148;
+  --accent: #D4AF37;
+  --white: #ffffff;
+  --max-w: 1100px;
+  --radius: 14px;
+  --font-sans: 'Poppins', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+body{margin:0;font-family:var(--font-sans);color:var(--text);background:var(--bg);}
+.container{max-width:var(--max-w);margin:0 auto;padding:28px;}
+.header{display:flex;align-items:center;gap:28px;padding:28px;border-radius:var(--radius);background:linear-gradient(180deg, rgba(250,220,217,0.6), rgba(255,255,255,0.4));}
+.site-title{font-family:var(--font-serif);font-size:48px;color:var(--accent);margin:0 0 8px 0;}
+.lead{margin:0;font-size:18px}
+.header img{width:320px;height:auto;border-radius:12px;object-fit:cover;border:4px solid rgba(212,175,55,0.12)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:18px}
+.card{background:var(--white);border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.authors{display:flex;gap:12px;align-items:center}
+.avatar{width:64px;height:64px;border-radius:50%;overflow:hidden;border:3px solid rgba(212,175,55,0.15)}
+.btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+@media (max-width:720px){.site-title{font-size:34px}.header img{width:180px}}
